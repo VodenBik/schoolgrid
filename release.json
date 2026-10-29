@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "installerUrl": "https://github.com/VodenBik/schoolgrid/releases/download/v1.0.3/SchoolScheduler-1.0.3-Setup.exe",
-  "sha256": "289DF10F3E1BA29D9AE9737E3D051C2E417AB66A8BEB16243E18DCBAE8498C23",
-  "notes": "Исправлено подключение Groq API в установленном приложении.",
+  "version": "1.0.4",
+  "installerUrl": "https://github.com/VodenBik/schoolgrid/releases/download/v1.0.4/SchoolScheduler-1.0.4-Setup.exe",
+  "sha256": "23dc418f68fbc130859faf8cf68e692fe07a684fb186946fe1b183366201126a",
+  "notes": "Усилена защита 30-дневного пробного периода и проверка подлинности лицензий. Повышена устойчивость к повреждению лицензионного состояния. Сохранена совместимость с ранее выданными бессрочными лицензиями; обновление с 1.0.3 сохраняет данные и настройки.",
   "required": false
 }
